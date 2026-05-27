@@ -1,0 +1,16 @@
+apple
+banana
+cat
+dog
+elephant
+fish
+goat
+hen
+iron
+jeeevan
+rose
+sun
+tv
+xray
+zoo
+
