@@ -1,0 +1,5 @@
+man command gives manual about a command
+
+eg->man cat ->gives manual about cat command
+
+
